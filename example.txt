@@ -1,0 +1,3 @@
+Hello! This is a line in my new file.
+Python makes file handling easy.
+This line was appended later!

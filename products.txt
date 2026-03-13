@@ -1,0 +1,3 @@
+Laptop | 35000
+Mobile | 15000
+Iphone | 50000
